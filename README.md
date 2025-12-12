@@ -8,7 +8,7 @@ Study correlations between different personality dimensions and external factors
 
 ├── Predict People Personality Types.ipynb    # Jupyter Notebook
 ├── data/
-│   └── data.csv     		# Data contains 40K+ samples each representing an individual with various features determining their MBTI type
+│   └── data.csv     		# Data contains 40K+ samples each representing MBTI type
 ├── requirements.txt            # Tools
 └── README.md                   # Project Description
 
@@ -24,7 +24,7 @@ Study correlations between different personality dimensions and external factors
 ## Install
 
 1. Git clone:
-   https://github.com/OlgaVoronkina/Analysis of People Personality Types.git
+   https://github.com/Olga-Voronkina/Analysis-of-people-personality-types.git
 2. Go to project folder:
    cd Project
 3. Install libraries and tools:
